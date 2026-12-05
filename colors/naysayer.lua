@@ -167,8 +167,6 @@ local groups = {
 	["luaTable"]    = { link = "NaysayerGold" },
 	["luaFunction"] = { link = "NaysayerWhite" },
 
-	["pythonOperator"] = { link = "NaysayerWhite" },
-
 	["javaScript"]           = { link = "NaysayerGold" },
 	["javaScriptFunction"]   = { link = "NaysayerWhite" },
 	["javaScriptIdentifier"] = { link = "NaysayerWhite" },
@@ -197,21 +195,26 @@ local groups = {
 	["@string.special.symbol"]      = { link = "String" },
 	["@string.special.path"]        = { link = "String" },
 	["@string.special.url"]         = { link = "String" },
+
 	["@constant"]                   = { link = "Constant" },
 	["@constant.builtin"]           = { link = "Constant" },
 	["@constant.macro"]             = { link = "Constant" },
+
 	["@variable"]                   = { link = "Variable" },
 	["@variable.c"]                 = { link = "Variable" },
 	["@variable.builtin"]           = { link = "Variable" },
 	["@variable.parameter"]         = { link = "Variable" },
 	["@variable.parameter.builtin"] = { link = "Variable" },
 	["@variable.member"]            = { link = "Variable" },
+
 	["@punctuation.delimiter"]      = { link = "NaysayerGold" },
 	["@punctuation.bracket"]        = { link = "NaysayerGold" },
 	["@punctuation.special"]        = { link = "NaysayerGold" },
+
 	["@constructor"]                = { link = "NaysayerGold" },
 	["@comment"]                    = { link = "Comment" },
 	["@comment.documentation"]      = { link = "Comment" },
+
 	["@keyword"]                    = { link = "Keyword" },
 	["@keyword.coroutine"]          = { link = "Keyword" },
 	["@keyword.function"]           = { link = "Keyword" },
@@ -235,6 +238,8 @@ local groups = {
 	["@type"]            = { link = "Type" },
 	["@type.builtin"]    = { link = "Type" },
 	["@type.definition"] = { link = "Type" },
+
+	["@boolean"] = { fg = p.lteal },
 
 	["@lsp.type.namespace"] = { link = "NaysayerGold" },
 
