@@ -11,6 +11,8 @@ local c = {
 	dodger_blue = "#1e90ff"
 }
 
+local t = "#0A525C"
+
 local p = {
 	teal = "#062329",
 	lteal = "#7AD0C6",
@@ -56,7 +58,7 @@ local groups = {
 	["CursorLineNr"]     = { link = "NaysayerGold" },
 	-- ["NonText"]       = { },
 	-- ["SpecialKey"]    = { },
-	["Visual"]           = { bg   = p.blue },
+	["Visual"]           = { bg   = t },
 	["VisualNOS"]        = { link = "Visual" },
 	["Search"]           = { fg   = c.brown_4, bg = c.pale_violet_red_2 },
 	["IncSearch"]        = { link = "Search" },
